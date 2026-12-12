@@ -1,9 +1,9 @@
 {
-  "versionName": "1.5.1",
-  "versionCode": 441688,
-  "apkUrl": "https://github.com/iegy/Jisr/releases/download/v1.5.1/Jisr-1.5.1.apk",
-  "size": 4900057,
-  "sha256": "78817431ecaf1f36690397318d0f7f3722f22825b8f4e4fe16871ca4012b5a12",
-  "notesAr": "• جسر للويندوز بقى بيستقبل الملفات من برامج تانية: «شارك بجسر» في كاسيت للويندوز بيفتح جسر على تبويب الإرسال والملفات جاهزة.\n• لو جسر فاتح بالفعل، الملفات بتروح لنفس النافذة بدل ما يفتح نسخة تانية.",
-  "notesEn": "• Jisr for Windows now accepts files from other apps: “Share with Jisr” in Cassette for Windows opens Jisr on the Send tab with the files ready.\n• If Jisr is already open, the files go to the same window instead of starting a second copy."
+  "versionName": "1.6.0",
+  "versionCode": 496842,
+  "apkUrl": "https://github.com/iegy/Jisr/releases/download/v1.6.0/Jisr-1.6.0.apk",
+  "size": 4900721,
+  "sha256": "985685b5b3ef2174dbe250cd031b8ea5cc15d56c50576615d10775026c20303c",
+  "notesAr": "• أمان أعلى في غرفة المشاركة: الملفات اللي بيرفعها الضيوف مبقتش تقدر تشغّل أي كود في صفحة الغرفة، واللي اتطرد مبيقدرش يرجع تاني.\n• جسر للويندوز بيعلّم الملفات اللي جاية من أجهزة تانية زي تنزيلات النت، وبينبّهك قبل ما تفتح برنامج أو سكربت.\n• إكمال النقل بعد انقطاع بقى مربوط بمفتاح الجهاز نفسه، مش باسمه بس.\n• إعدادات جسر للويندوز (الأجهزة الموثوقة ومجلد الاستقبال واللغة) بقت بتتحفظ صح.\n• جديد في الويندوز: «إرسال إلى ← جسر» من كليك يمين على أي ملف (من الإعدادات).\n• رسالة واضحة لو ملف اتمسح أو اتغير وهو بيتبعت.",
+  "notesEn": "• Safer share room: files guests upload can no longer run code in the room page, and a removed guest cannot come back.\n• Jisr for Windows marks files from other devices like internet downloads, and warns before opening a program or script.\n• Resuming an interrupted transfer is now tied to the device's own key, not just its name.\n• Jisr for Windows now saves its settings (trusted devices, receive folder, language) reliably.\n• New on Windows: \"Send to → Jisr\" from the right-click menu on any file (turn it on in Settings).\n• A clear message when a file is deleted or changed while it is being sent."
 }
